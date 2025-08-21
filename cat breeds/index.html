@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cat Lover's Corner</title>
+
+    <!-- Google Fonts: Fredoka for headings, Lato for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>The Cat Lover's Corner</h1>
+        <p>Your daily dose of feline fun and facts!</p>
+        <p> Purrr</p>
+    </header>
+
+    <main>
+        <!-- Featured Breed of the Day Section -->
+        <section id="featured-breed" class="featured-breed-section">
+            <h2>Featured Breed of the Day</h2>
+            <div class="featured-card">
+                <img id="featured-img" src="https://placekitten.com/g/600/400" alt="Featured cat breed">
+                <div class="featured-info">
+                    <h3 id="featured-name">Loading...</h3>
+                    <p id="featured-fact">Loading a fun fact...</p>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="cta-button">Learn More!</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grid of Cat Breeds -->
+        <section class="breed-gallery">
+            <h2>Explore the Breeds</h2>
+            <div class="breed-grid">
+                <!-- Cat breed cards will be dynamically inserted here by script.js -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 The Cat Lover's Corner. Made with ❤️ by Syahirah.</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

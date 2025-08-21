@@ -1,0 +1,187 @@
+/* --- Global Styles & Variables --- */
+:root {
+    --font-heading: 'Fredoka', sans-serif;
+    --font-body: 'Lato', sans-serif;
+
+    --cream-bg: #fffcf5;
+    --pastel-pink: #ffe2e2;
+    --pastel-blue: #d4eaf7;
+    --text-dark: #4e4a4a;
+    --accent-teal: #1abc9c;
+    --white: #ffffff;
+
+    --shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    --border-radius: 15px;
+}
+
+/* --- Base & Typography --- */
+body {
+    font-family: var(--font-body);
+    background-color: var(--cream-bg);
+    color: var(--text-dark);
+    margin: 0;
+    /* Subtle repeating paw print background */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cg fill-rule='evenodd'%3E%3Cg fill='%23e8e1d1' fill-opacity='0.4'%3E%3Cpath d='M0 38.59l2.83-2.83 1.41 1.41L1.41 40H0v-1.41zM0 1.4l2.83 2.83 1.41-1.41L1.41 0H0v1.41zM38.59 40l-2.83-2.83 1.41-1.41L40 38.59V40h-1.41zM40 1.41l-2.83 2.83-1.41-1.41L38.59 0H40v1.41z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- Header --- */
+.site-header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--pastel-pink);
+}
+
+.site-header h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+/* --- Featured Breed Section --- */
+.featured-breed-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.featured-card {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    text-align: left;
+}
+
+@media (min-width: 768px) {
+    .featured-card {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.featured-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.featured-info {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.featured-info h3 {
+    font-size: 2.5rem;
+    margin-top: 0;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent-teal);
+    color: var(--white);
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    align-self: flex-start;
+}
+
+.cta-button:hover {
+    transform: scale(1.05);
+    background-color: #16a085;
+}
+
+/* --- Breed Gallery & Cards --- */
+.breed-gallery h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.breed-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.breed-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.breed-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.breed-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Allows the content to fill the card */
+}
+
+.card-content h3 {
+    font-size: 1.5rem;
+    margin: 0 0 10px;
+}
+
+.card-content p {
+    margin: 0 0 15px;
+    line-height: 1.5;
+    flex-grow: 1; /* Pushes the button to the bottom */
+}
+
+.card-button {
+    display: inline-block;
+    background-color: var(--pastel-blue);
+    color: var(--text-dark);
+    padding: 8px 15px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+    text-align: center;
+    margin-top: auto; /* Aligns button to the bottom */
+}
+
+.breed-card p strong {
+    color: var(--accent-teal);
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    background-color: var(--pastel-blue);
+    color: var(--text-dark);
+}
+
+.card-button:hover {
+    background-color: #b9d9eb;
+}
